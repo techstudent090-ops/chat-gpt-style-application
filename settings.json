@@ -1,0 +1,7 @@
+{
+  "eslint.workingDirectories": ["frontend", "backend"],
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  }
+}
